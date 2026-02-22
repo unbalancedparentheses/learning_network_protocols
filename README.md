@@ -12,17 +12,22 @@ Network protocols, RFCs, and internet infrastructure.
 
 ## Must-Read RFCs
 
-- [RFC 793](https://datatracker.ietf.org/doc/html/rfc793) - Transmission Control Protocol (TCP)
-- [RFC 791](https://datatracker.ietf.org/doc/html/rfc791) - Internet Protocol (IP)
-- [RFC 1035](https://datatracker.ietf.org/doc/html/rfc1035) - Domain Name System (DNS)
-- [RFC 2616](https://datatracker.ietf.org/doc/html/rfc2616) - HTTP/1.1 (historical, superseded by RFC 7230-7235)
-- [RFC 7540](https://datatracker.ietf.org/doc/html/rfc7540) - HTTP/2
-- [RFC 9000](https://datatracker.ietf.org/doc/html/rfc9000) - QUIC: A UDP-Based Multiplexed and Secure Transport
-- [RFC 8446](https://datatracker.ietf.org/doc/html/rfc8446) - TLS 1.3
-- [RFC 4271](https://datatracker.ietf.org/doc/html/rfc4271) - Border Gateway Protocol (BGP-4)
-- [RFC 3550](https://datatracker.ietf.org/doc/html/rfc3550) - RTP: Real-Time Transport Protocol
-- [RFC 6455](https://datatracker.ietf.org/doc/html/rfc6455) - The WebSocket Protocol
-- [RFC 7049](https://datatracker.ietf.org/doc/html/rfc7049) - Concise Binary Object Representation (CBOR)
+- [RFC 793](https://datatracker.ietf.org/doc/html/rfc793) - Transmission Control Protocol (TCP). The original spec: connection establishment, flow control, reliability. Read alongside Stevens.
+- [RFC 791](https://datatracker.ietf.org/doc/html/rfc791) - Internet Protocol (IP). The fundamental datagram format and addressing that underpins the entire internet. Short and readable.
+- [RFC 1035](https://datatracker.ietf.org/doc/html/rfc1035) - Domain Name System (DNS). How names become addresses. Focus on the message format and resolution algorithm.
+- [RFC 2616](https://datatracker.ietf.org/doc/html/rfc2616) - HTTP/1.1 (historical, superseded by RFC 7230-7235). The protocol every web developer uses daily.
+- [RFC 7540](https://datatracker.ietf.org/doc/html/rfc7540) - HTTP/2. Multiplexed streams, header compression, server push. Major performance improvement over HTTP/1.1.
+- [RFC 9000](https://datatracker.ietf.org/doc/html/rfc9000) - QUIC. UDP-based multiplexed transport with built-in encryption. Replaces TCP+TLS for HTTP/3.
+- [RFC 8446](https://datatracker.ietf.org/doc/html/rfc8446) - TLS 1.3. Simplified handshake, forward secrecy by default. Understand the security model.
+- [RFC 4271](https://datatracker.ietf.org/doc/html/rfc4271) - Border Gateway Protocol (BGP-4). How autonomous systems exchange routing information. The glue of the internet.
+- [RFC 3550](https://datatracker.ietf.org/doc/html/rfc3550) - RTP: Real-Time Transport Protocol. Audio/video streaming over UDP with timing reconstruction and loss detection.
+- [RFC 6455](https://datatracker.ietf.org/doc/html/rfc6455) - The WebSocket Protocol. Full-duplex communication over a single TCP connection. The HTTP upgrade mechanism.
+- [RFC 7049](https://datatracker.ietf.org/doc/html/rfc7049) - CBOR. Binary JSON alternative designed for constrained environments and IoT.
+
+## YouTube
+
+- [Ben Eater's Networking Series](https://www.youtube.com/playlist?list=PLowKtXNTBypH19whXTVoG3oKSuOcw_XeW) - Hardware-level networking built from scratch, showing how bits become frames and packets.
+- [Jim Kurose's Computer Networking Lectures](https://www.youtube.com/playlist?list=PLm556dMNleHc1MWN5BX9B2XkwkNE2Djiu) - Companion lectures to the Kurose & Ross textbook, by the author himself.
 
 ## Papers
 
